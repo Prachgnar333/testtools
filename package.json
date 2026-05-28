@@ -1,0 +1,16 @@
+{
+  "name": "lab05",
+  "version": "1.0.0",
+  "description": "Lab05 - JMeter-style Performance Load Test in JavaScript (Exercise A)",
+  "main": "loadTest.js",
+  "scripts": {
+    "start": "node loadTest.js",
+    "start:mock": "node loadTest.js --mock"
+  },
+  "keywords": ["jmeter", "load-test", "performance", "lab05"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.9.0"
+  }
+}
